@@ -1,0 +1,14 @@
+{
+  "update": {
+    "version": "1.1.0",
+    "release_date": "2026-12-23",
+    "title": "New Update",
+    "message": "App needs to be updated to continue.",
+    "changes": [
+      "Fixed some bugs",
+      "Improved performance"
+    ],
+    "mandatory": false,
+    "download_url": "https://t.me/+Qjrl3DUTGVU2MWZl"
+  }
+}
